@@ -1,47 +1,43 @@
+# ABBU TIGER 🐅
+## Music Composition Settings
 
-# ABBU TIGER – Music Configuration
+### Basic Settings
+- Genre: Mass Commercial / Bollywood
+- Tempo: 110 BPM
+- Key: D Minor
+- Time Signature: 4/4
+- Target Duration: 2:45–3:15
+- Vocal Style: Powerful Male Vocals
+- Language: Hindi + English
 
-## Basic Settings
+### Instrument Selection
+1. Heavy cinematic drums
+2. Dhol and tasha
+3. Deep electronic bass
+4. Brass trumpets
+5. Electric guitar
+6. Synthesizers
+7. Crowd chants
 
-Song Name: ABBU TIGER
-Genre: Telugu Commercial Mass
-Language: Hindi + English
-Mood: Energetic / Funny / Celebration
+### Song Arrangement
 
-## Tempo
+| Section | Arrangement |
+|---|---|
+| Intro | Cinematic build-up and tiger entry |
+| Verse 1 | Groovy bass and light percussion |
+| Pre-Chorus | Rising drums and tension |
+| Chorus | Heavy dhol, bass and brass |
+| Comedy Rap | Funky beat and playful bass |
+| Outro | Big drums and crowd chanting |
 
-Target BPM: 140
-Time Signature: 4/4
+### Vocal Direction
+- Deep and energetic male lead.
+- Strong pronunciation of ABBU TIGER.
+- Group chanting during chorus.
+- Funny, expressive rap delivery.
+- Powerful final shout.
 
-## Musical Style
+### Production Goal
+Create an original, energetic Bollywood mass-commercial song with a humorous personality and memorable chorus.
 
-- Heavy cinematic drums
-- Powerful dhol beats
-- Deep electronic bass
-- Energetic synthesizers
-- Brass hits
-- Crowd shouting effects
-
-## Instruments
-
-1. Dhol
-2. Electronic Drum Kit
-3. Bass Guitar
-4. Synthesizer
-5. Brass Section
-6. Percussion
-
-## Vocal Arrangement
-
-- Powerful male lead
-- Energetic rap section
-- Group chanting
-- Layered chorus
-
-## Musical Key
-
-To be decided during composition.
-
-## Status
-
-Planning stage.
+**STATUS:** Composition planning.
